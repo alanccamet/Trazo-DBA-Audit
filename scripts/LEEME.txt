@@ -1,0 +1,36 @@
+TRAZO - CARPETA FINAL DE SCRIPTS (ORDEN DE EJECUCION)
+Probada de principio a fin sobre una instalacion limpia del caso:
+los 21 pasos corren sin errores y 20_Verificacion_Final da 25 de 25 PASA.
+
+Workbench: File > Open SQL Script + rayo.   .bat: doble clic (Windows).
+Carpeta macos/: versiones .sh de los tres archivos .bat.
+
+ANTES (diagnostico y primeras correcciones)
+ 00_caso2_trazo.sql                    instalacion original del caso
+ 01_Diagnostico_Antes.sql              diagnostico inicial (solo lee)
+ 02_Remediacion.sql                    duplicados, llaves foraneas, evento desactivado
+ 03_Recuperacion.sql                   recuperacion de comentarios desde la replica
+ 04_Diagnostico_Seguridad.sql          privilegios, replicacion, auditoria (solo lee)
+ 05_Remediacion_Seguridad.sql          minimo privilegio para la cuenta trazo
+ 06_Optimizacion.sql                   consultas criticas y parametros (solo lee)
+ 07_Indices_y_Permisos_Replicador.sql  indices compuestos y permisos del replicador
+
+DESPUES (remediacion completa y verificacion)
+ 08_Estado_Actual.sql                  que esta hecho y que falta (solo lee)
+ 09_U1_Restricciones.sql               NOT NULL, UNIQUE, CHECK, AUTO_INCREMENT
+ 10_U2_Espacio_Disponibilidad.sql      espacio, crecimiento, fragmentacion (solo lee)
+ 11_U3_Roles_Replica.sql               roles, replica reparada y de solo lectura
+ 12_U4_Respaldos.sql                   registro honesto de respaldos
+ 13_respaldo_completo.bat              respaldo completo verificado
+ 14_Comentario_Prueba_Incremental.sql  dato nuevo para probar el incremental
+ 15_respaldo_incremental.bat           respaldo incremental
+ 16_U3_Monitoreo_Auditoria.sql         alertas automaticas y auditoria de borrados
+ 17_restaurar_prueba.bat               restaura en trazo_restaurada y mide el RTO
+ 18_U4_Prueba_Restauracion.sql         compara produccion contra la copia
+ 19_U5_Tiempos_Parametros.sql          tiempos reales, indices redundantes, slow log
+ 20_Verificacion_Final.sql             todo debe decir PASA
+
+Requisito para los .bat (una vez), en cmd dentro de la carpeta bin de MySQL:
+  mysql_config_editor set --login-path=respaldo --user=root --password
+
+Para empezar de cero: REINICIAR_antes_de_00.sql y luego 00_caso2_trazo.sql.

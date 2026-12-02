@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# IDE
+.vscode/
+.idea/
+
+# Credenciales y configuraciones privadas
+.env
+.env.*
+!.env.example
+.my.cnf
+
+# Respaldos de bases de datos
+*.dump
+*.bak
+*.sql.gz
+*.log
+trazo_antes.sql
+trazo_despues.sql
+backups/
+
+# Archivos temporales
+*.tmp
+~$*
+
+# Documentos editables duplicados
+*.docx
+*.pptx

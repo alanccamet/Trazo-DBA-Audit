@@ -1,0 +1,36 @@
+PROYECTO FINAL - ADMINISTRACIÓN DE BASES DE DATOS
+Caso 2: Trazo - "La noche en que se borró producción"
+FES Acatlán, UNAM - Grupo 1704
+Profesora: Zamora Carrillo Marisa Ivonne
+Equipo: Baez Villanueva Mauricio Omar, Camet Castillo Alan
+
+CONTENIDO
+---------
+1_Informe/
+   Trazo_Informe_Final.docx  Informe de auditoría (resumen ejecutivo, tabla de hallazgos,
+                             desarrollo por unidad, reto principal y postmortem, ODS,
+                             conclusiones y fuentes)
+   Trazo_Informe_Final.pdf   El mismo informe en PDF
+
+2_Scripts/Trazo_Scripts_Final/
+   Scripts del "antes" y del "después", numerados del 00 al 20 en orden de ejecución
+   y probados de principio a fin sobre una instalación limpia del caso.
+   - 00: instalación de la base heredada (Anexo A del caso)
+   - 01 a 20: diagnóstico, remediación, respaldos, restauración y verificación final
+   - REINICIAR_antes_de_00.sql: solo si se quiere repetir todo desde cero
+   - LEEME.txt: instrucciones de ejecución
+   - macos/: versiones .sh de los respaldos para macOS
+
+3_Presentacion/
+   Presentación "informe a cliente" (PowerPoint y PDF)
+
+4_Extras/
+   Instructivo_Trazo.pdf        Guía paso a paso para ejecutar el proyecto
+   Trazo_Tabla_de_hallazgos.pdf Tabla de hallazgos para consulta rápida
+   Evidencias/                  Capturas de pantalla de la ejecución
+
+CÓMO EJECUTAR
+-------------
+Abrir cada script en MySQL Workbench (File > Open SQL Script) y ejecutarlo con el rayo,
+en orden del 00 al 20. Los pasos 13, 15 y 17 son archivos .bat (doble clic).
+Resultado esperado del paso 20: 25 comprobaciones con estado PASA.
