@@ -186,7 +186,13 @@ El instructivo original está orientado a Windows. En esta versión, los archivo
 
 ## Autores
 
-Proyecto desarrollado en equipo como parte de la asignatura de Administración de Bases de Datos.
+### Colaboración y desarrollo del proyecto
+
+El proyecto fue desarrollado de manera conjunta por ambos integrantes, utilizando MySQL Workbench como herramienta principal de trabajo, debido a su adecuación al contexto académico y a las necesidades de administración, diagnóstico y remediación de bases de datos.
+
+El repositorio de GitHub fue creado posteriormente a la finalización del proyecto con el propósito de documentar, preservar y presentar los resultados como parte de nuestros portafolios profesionales.
+
+Por esta razón, el historial de commits no refleja la totalidad del proceso de desarrollo ni las contribuciones individuales. Los scripts, las pruebas, la documentación y los resultados presentados son producto del trabajo colaborativo de ambos autores.
 
 - **Alan Castillo Camet** — [GitHub](https://github.com/alanccamet)
 - **Mauricio Omar Báez Villanueva** — [GitHub](https://github.com/mauriciobaezv)
