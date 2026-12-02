@@ -189,7 +189,7 @@ El instructivo original está orientado a Windows. En esta versión, los archivo
 Proyecto desarrollado en equipo como parte de la asignatura de Administración de Bases de Datos.
 
 - **Alan Castillo Camet** — [GitHub](https://github.com/alanccamet)
-- **Mauricio Omar Báez Villanueva**
+- **Mauricio Omar Báez Villanueva** — [GitHub](https://github.com/mauriciobaezv)
 
 **Universidad Nacional Autónoma de México (UNAM)**  
 Facultad de Estudios Superiores Acatlán  
